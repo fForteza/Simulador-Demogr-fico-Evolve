@@ -1,0 +1,21 @@
+{
+  "name": "simulador-demografico",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Explorador de tendencias demográficas (1700-hoy) con vista actuarial para seguros. Datos de Our World in Data.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "data": "node scripts/build-data.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}
